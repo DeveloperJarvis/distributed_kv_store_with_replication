@@ -1,7 +1,7 @@
 @echo off
 
 REM Root directory
-@REM set ROOT=log_pattern_detection_tool
+@REM set ROOT=distributed_kv_store_with_replication
 set ROOT=.
 
 REM Create directories if they do not exist
