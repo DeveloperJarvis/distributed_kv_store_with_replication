@@ -3,7 +3,7 @@
 #
 # Copyright (C) 2023 Developer Jarvis (Pen Name)
 #
-# This file is part of the [Project Name] Library. This library is free
+# This file is part of the Distributed KV Store with Replication Library. This library is free
 # software; you can redistribute it and/or modify it under the
 # terms of the GNU General Public License as published by the
 # Free Software Foundation; either version 3, or (at your option)
@@ -19,7 +19,8 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
-# [Project Name] - [brief description of what it does]
+# Distributed KV Store with Replication - Multiple nodes storing data with leader election
+#                   Skills: networking, distributed algorithms (Raft-lite) concurrency
 #
 # Author: Developer Jarvis (Pen Name)
 # Contact: https://github.com/DeveloperJarvis
@@ -27,9 +28,13 @@
 # --------------------------------------------------
 
 # --------------------------------------------------
-# <MODULE_NAME> MODULE
+# __init__ MODULE
 # --------------------------------------------------
-
+"""
+Configuration package for Distributed KV Store.
+Provides access to default runtime settings and environment overrides.
+"""
 # --------------------------------------------------
 # imports
 # --------------------------------------------------
+from .config import Config
